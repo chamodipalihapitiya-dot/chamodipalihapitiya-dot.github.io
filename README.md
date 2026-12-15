@@ -1,4 +1,4 @@
-# Dilshani Palihapitiya — Portfolio
+# Dilshani Palihapitiya Portfolio
 
 Personal portfolio featuring computer vision, AI research, and mechatronics projects.
 
